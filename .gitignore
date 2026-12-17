@@ -1,0 +1,23 @@
+# قواعد البيانات
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# المفاتيح والملفات السرية
+.smartoutlier_cookie_secret
+.streamlit/secrets.toml
+.env
+.env.*
+
+# ملفات المستخدمين
+uploads/
+camera_images/
+
+# ملفات Python المؤقتة
+__pycache__/
+*.pyc
+
+# ملفات النظام
+.DS_Store
