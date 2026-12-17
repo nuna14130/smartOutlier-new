@@ -6,3 +6,6 @@ Pillow
 easyocr
 streamlit-cookies-manager
 python-docx
+pytesseract
+opencv-python-headless
+pdfplumber
